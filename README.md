@@ -1,5 +1,7 @@
 # LeAIrn HR
 
+**Demo video:** [Watch the screen recording of the app](https://drive.google.com/drive/u/0/folders/1JECj93EbONgLlaBDyGo90Lld4jOnFS8W)
+
 An educational platform that teaches recruiters how to use AI **consciously** in early-stage recruitment — CV screening, candidate summaries, and recruiter communication, without giving hiring decisions to AI.
 
 Built with **React + Vite + Tailwind + Firebase + Cloud Functions**.
